@@ -2,7 +2,78 @@
 
 All notable changes to this project will be documented in this file.
 
-## [0.16.17] - 2026-08-30
+## [0.16.22] - 2026-10-19
+
+### Features
+
+- *(ruby)* Add opt-in languages to extension metadata (#346)
+
+### Bug Fixes
+
+- *(ruby)* Adjust identifier highlights (#348)
+
+### Testing
+
+- RBS support (#343)
+
+### Miscellaneous Tasks
+
+- *(ts-query)* Autocomplete more captures (#347)
+- *(deps)* Update rust crate insta to v1.49.0 (#344)
+- *(deps)* Update rust crate serde_json to v1.0.154 (#345)
+- *(ts-query)* Correct predicate and directive completions (#350)
+
+## [0.16.21] - 2026-09-24
+
+### Features
+
+- *(ruby)* Add highlights for `lambda_parameters` (#340)
+- *(ruby)* Remove code snippets (#317)
+
+### Bug Fixes
+
+- *(ruby)* Adjust constant/keyword highlights (#341)
+
+## [0.16.20] - 2026-09-23
+
+### Features
+
+- *(ruby)* Remove embedding queries (#327)
+
+### Bug Fixes
+
+- *(ruby)* Highlight RBI files (#330)
+- *(ruby)* Highlight `undef as keyword (#328)
+- *(ruby)* Highlight `rational` and `complex` (#332)
+- *(ruby)* Highlight case-equality operator (#334)
+- *(ruby)* Highlight character literals (#333)
+- *(ruby)* Improve indentation for `case...in` statements (#335)
+- *(ruby)* Adjust specifity of word characters (#336)
+- *(ruby)* Detect more brackets (#337)
+- *(ruby)* Adjust capture predicates (#339)
+- *(ruby)* Adjust operator highlights (#338)
+
+### Miscellaneous Tasks
+
+- *(ts-query)* Update indents configuration (#329)
+
+## [0.16.19] - 2026-09-10
+
+### Bug Fixes
+
+- *(ruby)* Inject request types for debug requests (#325)
+
+## [0.16.18] - 2026-09-07
+
+### Bug Fixes
+
+- *(gemset)* Stop calling std::env::split_paths on wasm (#323)
+
+### Miscellaneous Tasks
+
+- Update CHANGELOG.md (#320)
+
+## [0.16.17] - 2026-08-29
 
 ### Bug Fixes
 
@@ -11,10 +82,6 @@ All notable changes to this project will be documented in this file.
 ### Testing
 
 - Move `MockCommandExecutor` to a shared location (#316)
-
-### Miscellaneous Tasks
-
-- Update CHANGELOG.md
 
 ## [0.16.16] - 2026-08-29
 
